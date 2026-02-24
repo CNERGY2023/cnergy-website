@@ -1,0 +1,227 @@
+2026-02-15T13:37:32.331Z [console][error] ./user/app/src/components/chat/chat-modal.tsx:4:1
+Module not found: Can't resolve '@ai-sdk/react'
+  2 |
+  3 | import React, { useRef, useEffect } from "react";
+> 4 | import { useChat } from "@ai-sdk/react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { X, Send, MessageCircle, Sparkles } from "lucide-react";
+  6 |
+  7 | interface ChatModalProps {
+
+https://nextjs.org/docs/messages/module-not-found
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export DEFAULT_MAX_DOWNLOAD_SIZE doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export DEFAULT_MAX_DOWNLOAD_SIZE was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import VERSION?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export DownloadError doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export DownloadError was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import isAbortError?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/@ai-sdk/gateway/dist/index.mjs:1171:1
+Export createProviderToolFactoryWithOutputSchema doesn't exist in target module
+  1169 |
+  1170 | // src/tool/perplexity-search.ts
+> 1171 | import {
+       | ^^^^^^^^
+> 1172 |   createProviderToolFactoryWithOutputSchema as createProviderToolFactoryWithOutputSchema2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1173 |   lazySchema as lazySchema7,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1174 |   zodSchema as zodSchema7
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1175 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1176 | import { z as z10 } from "zod";
+  1177 | var perplexitySearchInputSchema = lazySchema7(
+  1178 |   () => zodSchema7(
+
+The export createProviderToolFactoryWithOutputSchema was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import createProviderDefinedToolFactoryWithOutputSchema?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:7866:1
+Export isNonNullable doesn't exist in target module
+  7864 |
+  7865 | // src/ui/convert-to-model-messages.ts
+> 7866 | import {
+       | ^^^^^^^^
+> 7867 |   isNonNullable
+       | ^^^^^^^^^^^^^^^
+> 7868 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7869 | async function convertToModelMessages(messages, options) {
+  7870 |   const modelMessages = [];
+  7871 |   if (options == null ? void 0 : options.ignoreIncompleteToolCalls) {
+
+The export isNonNullable was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import isUrlSupported?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export readResponseWithSizeLimit doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export readResponseWithSizeLimit was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import createJsonStreamResponseHandler?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:32.331Z [console][error] ./user/app/src/components/chat/chat-modal.tsx:4:1
+Module not found: Can't resolve '@ai-sdk/react'
+  2 |
+  3 | import React, { useRef, useEffect } from "react";
+> 4 | import { useChat } from "@ai-sdk/react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { X, Send, MessageCircle, Sparkles } from "lucide-react";
+  6 |
+  7 | interface ChatModalProps {
+
+https://nextjs.org/docs/messages/module-not-found
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export DEFAULT_MAX_DOWNLOAD_SIZE doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export DEFAULT_MAX_DOWNLOAD_SIZE was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import VERSION?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export DownloadError doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export DownloadError was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import isAbortError?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/@ai-sdk/gateway/dist/index.mjs:1171:1
+Export createProviderToolFactoryWithOutputSchema doesn't exist in target module
+  1169 |
+  1170 | // src/tool/perplexity-search.ts
+> 1171 | import {
+       | ^^^^^^^^
+> 1172 |   createProviderToolFactoryWithOutputSchema as createProviderToolFactoryWithOutputSchema2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1173 |   lazySchema as lazySchema7,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1174 |   zodSchema as zodSchema7
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1175 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1176 | import { z as z10 } from "zod";
+  1177 | var perplexitySearchInputSchema = lazySchema7(
+  1178 |   () => zodSchema7(
+
+The export createProviderToolFactoryWithOutputSchema was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import createProviderDefinedToolFactoryWithOutputSchema?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:7866:1
+Export isNonNullable doesn't exist in target module
+  7864 |
+  7865 | // src/ui/convert-to-model-messages.ts
+> 7866 | import {
+       | ^^^^^^^^
+> 7867 |   isNonNullable
+       | ^^^^^^^^^^^^^^^
+> 7868 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7869 | async function convertToModelMessages(messages, options) {
+  7870 |   const modelMessages = [];
+  7871 |   if (options == null ? void 0 : options.ignoreIncompleteToolCalls) {
+
+The export isNonNullable was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import isUrlSupported?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-15T13:37:39.377Z [console][error] ./user/app/node_modules/ai/dist/index.mjs:1096:1
+Export readResponseWithSizeLimit doesn't exist in target module
+  1094 |
+  1095 | // src/util/download/download.ts
+> 1096 | import {
+       | ^^^^^^^^
+> 1097 |   DownloadError as DownloadError2,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1098 |   readResponseWithSizeLimit,
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1099 |   DEFAULT_MAX_DOWNLOAD_SIZE
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 1100 | } from "@ai-sdk/provider-utils";
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  1101 | import {
+  1102 |   withUserAgentSuffix,
+  1103 |   getRuntimeEnvironmentUserAgent
+
+The export readResponseWithSizeLimit was not found in module [project]/user/app/node_modules/@ai-sdk/provider-utils/dist/index.mjs [app-client] (ecmascript) <exports>.
+Did you mean to import createJsonStreamResponseHandler?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+2026-02-16T14:16:55.558Z [console][warn] Image with src "https://images.unsplash.com/photo-1589923188651-268a9765e432?w=600&q=80" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+2026-02-16T14:16:55.560Z [console][warn] Image with src "https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=600&q=80" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+2026-02-16T14:16:55.669Z [console][warn] Image with src "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
